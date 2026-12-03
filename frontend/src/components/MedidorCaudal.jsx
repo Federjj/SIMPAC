@@ -165,7 +165,7 @@ export default function MedidorCaudal({ c, rio, estado = null, viejo = false, cl
           <text x={CX} y={CY - 28} textAnchor="middle" className="med-numero" style={{ fill: e.modo === "sin_medicion" ? GRIS : "#0F172A" }}>
             {numero ?? "Sin medición"}
           </text>
-          {numero != null && (
+          {numero != null && c?.unidad !=null && c?.unidad && (
             <text x={CX} y={CY - 10} textAnchor="middle" fontSize="12" fill="currentColor">
               {c.unidad}
             </text>
